@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: store
+  datasource:
+    url: jdbc:mysql://localhost:3306/store?createDatabaseIfNotExist=true
+    username: root
+    password: 918273645
+stripe:
+  apiUrl: https://api.stripe.com
+  enabled: true
+  timeout: 1000
+  supported-currencies: EUR,GBP,USD
+payment:
+  gateway: paypal
+server-settings:
+  host: https://localhost
+  port: 5173
